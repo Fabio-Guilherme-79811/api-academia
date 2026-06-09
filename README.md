@@ -18,3 +18,4 @@ npm run dev
 
 ## Entidade Aluno
 nome, email, plano (Básico/Premium/VIP), mensalidade, ativo
+a
